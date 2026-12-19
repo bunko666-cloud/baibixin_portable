@@ -1,0 +1,3 @@
+comment = 'baibixin_portable (白鼻心可攜版): pure SQL/PL/pgSQL portable edition of baibixin (Taiwan-native data masking, deterministic pseudonymization & JSONB redaction)'
+default_version = '0.1.0'
+relocatable = false
